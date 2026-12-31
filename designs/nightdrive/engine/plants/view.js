@@ -1,0 +1,1 @@
+const t=Array.from({length:6},(()=>[0,0,0,0]));export function sides(o){for(let r=0;r<6;r++){const e=1&r?-1:1,n=r>>1,f=t[r];for(let t=0;t<4;t++)f[t]=o[4*t+3]+e*o[4*t+n];const s=Math.hypot(f[0],f[1],f[2])||1;for(let t=0;t<4;t++)f[t]/=s}return t}

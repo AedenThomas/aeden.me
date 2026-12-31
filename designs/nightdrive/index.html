@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script src="/designs/kit/roulette.js?v=f4ca2388ea"></script><script type="importmap">{"imports":{"/designs/kit/site.js":"/designs/kit/site.js?v=373379e76e","/designs/kit/warm.js":"/designs/kit/warm.js?v=1d67822e5b"}}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aeden Thomas · Night Drive</title>
+<meta name="description" content="Aeden Thomas, full-stack engineer in London.">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#131118">
+<link rel="canonical" href="https://aeden.me/">
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cabin:wght@400..700&family=Hammersmith+One&family=Sofia+Sans+Extra+Condensed:wght@900&display=swap">
+<link rel="modulepreload" href="/designs/kit/kit.js?v=8f944c58b1">
+<link rel="modulepreload" href="/designs/kit/site.js?v=373379e76e">
+<link rel="modulepreload" href="content.js?v=634ff8278a">
+<link rel="modulepreload" href="ui/icons.js?v=6cfd6d9bab">
+<link rel="stylesheet" href="style.css?v=e6355807c2">
+<script>/* Whether to try the game at all, settled before anything is painted. "3g" is often a wrong guess, so it still gets the city.
+Whoever wants less motion or less data gets the page, and a line that says there is a game: it links to ?play. */
+!function (root, net, q) {
+	if (/[?&]page\b/.test(q) || !("WebGL2RenderingContext" in window)) return;
+	const less = matchMedia("(prefers-reduced-motion: reduce)").matches || net.saveData || /2g/.test(net.effectiveType || "");
+	root.classList.add(less && !/[?&]play\b/.test(q) ? "less" : "may");
+}(document.documentElement, navigator.connection || {}, location.search);</script>
+<script>document.fonts && ['1em "Hammersmith One"', '900 1em "Sofia Sans Extra Condensed"', '1em Cabin'].forEach(f => document.fonts.load(f, "A"));</script>
+<script type="module" src="main.js?v=3dc833c4b1"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<path id="logo-ink" d="M46.92 39.12C49.77 17.21 69.22 0 91.13 0L119.38 0C141.28 0 156.26 17.21 153.41 39.12L153.22 40.57L98.89 40.57C96.46 40.57 94.3 42.48 93.98 44.91L93.51 48.54C93.19 50.97 94.86 52.88 97.29 52.88L112.5 52.88C134.41 52.88 149.38 70.09 146.54 92L144.75 105.76C141.9 127.67 122.45 144.88 100.54 144.88L72.29 144.88C50.39 144.88 35.41 127.67 38.26 105.76L38.45 104.31L92.78 104.31C95.21 104.31 97.37 102.4 97.69 99.97L98.16 96.35C98.48 93.91 96.81 92 94.38 92L79.17 92C57.26 92 42.29 74.79 45.13 52.88ZM165.02 0L212.83 0L208.68 31.87L229.69 31.87C251.6 31.87 266.57 49.09 263.72 70.99L254.12 144.88L206.31 144.88L215.16 76.79C215.48 74.35 213.81 72.44 211.38 72.44L207.76 72.44C205.32 72.44 203.16 74.35 202.84 76.79L193.99 144.88L146.18 144.88ZM442.46 0L490.28 0L486.32 30.43L508.05 30.43L503.53 65.2L481.8 65.2L477.09 101.42C476.67 104.66 478.89 107.21 482.13 107.21L498.07 107.21L493.17 144.88L462.75 144.88C440.84 144.88 425.87 127.67 428.72 105.76L433.99 65.2L415.15 65.2L419.67 30.43L438.51 30.43ZM32.26 151.88L81.7 151.88C97.43 151.88 108.19 164.25 106.14 179.98L102.9 204.96C100.85 220.69 86.88 233.06 71.15 233.06L56.05 233.06L53.08 255.95L18.73 255.95ZM66.35 177.9C64.6 177.9 63.05 179.27 62.82 181.02L59.84 203.92C59.62 205.67 60.81 207.04 62.56 207.04L65.16 207.04C66.91 207.04 68.46 205.67 68.69 203.92L71.67 181.02C71.89 179.27 70.7 177.9 68.95 177.9ZM110.83 179.98C112.87 164.25 126.84 151.88 142.58 151.88L163.92 151.88C179.65 151.88 190.41 164.25 188.36 179.98L183.9 214.33L143.83 214.33C142.08 214.33 140.53 215.7 140.3 217.45L139.96 220.05C139.74 221.8 140.93 223.17 142.68 223.17L182.75 223.17L182.14 227.85C180.09 243.59 166.12 255.95 150.39 255.95L129.05 255.95C113.32 255.95 102.56 243.59 104.6 227.85ZM148.7 176.86C146.95 176.86 145.4 178.23 145.17 179.98L143.82 190.39C143.59 192.14 144.79 193.51 146.54 193.51L149.14 193.51C150.89 193.51 152.44 192.14 152.66 190.39L154.02 179.98C154.25 178.23 153.05 176.86 151.3 176.86ZM193.05 179.98C195.09 164.25 209.06 151.88 224.8 151.88L246.13 151.88C261.87 151.88 272.62 164.25 270.58 179.98L264.36 227.85C262.31 243.59 248.34 255.95 232.6 255.95L211.27 255.95C195.53 255.95 184.78 243.59 186.82 227.85ZM230.78 177.9C229.03 177.9 227.48 179.27 227.25 181.02L221.3 226.81C221.07 228.56 222.27 229.94 224.02 229.94L226.62 229.94C228.37 229.94 229.92 228.56 230.15 226.81L236.1 181.02C236.33 179.27 235.13 177.9 233.38 177.9ZM278.92 151.88L328.35 151.88C344.09 151.88 354.84 164.25 352.8 179.98L349.55 204.96C347.5 220.69 333.53 233.06 317.8 233.06L302.71 233.06L299.73 255.95L265.39 255.95ZM313 177.9C311.25 177.9 309.7 179.27 309.47 181.02L306.49 203.92C306.27 205.67 307.46 207.04 309.21 207.04L311.81 207.04C313.56 207.04 315.11 205.67 315.34 203.92L318.32 181.02C318.54 179.27 317.35 177.9 315.6 177.9ZM361.13 151.88L395.48 151.88L385.87 225.77C385.57 228.1 387.16 229.94 389.49 229.94L399.9 229.94L396.52 255.95L375.7 255.95C359.97 255.95 349.21 243.59 351.26 227.85ZM411.08 179.98C413.12 164.25 427.09 151.88 442.83 151.88L464.16 151.88C479.9 151.88 490.66 164.25 488.61 179.98L484.15 214.33L444.08 214.33C442.33 214.33 440.78 215.7 440.55 217.45L440.21 220.05C439.98 221.8 441.18 223.17 442.93 223.17L483 223.17L482.39 227.85C480.34 243.59 466.37 255.95 450.63 255.95L429.3 255.95C413.56 255.95 402.81 243.59 404.85 227.85ZM448.95 176.86C447.2 176.86 445.65 178.23 445.42 179.98L444.07 190.39C443.84 192.14 445.04 193.51 446.78 193.51L449.39 193.51C451.13 193.51 452.69 192.14 452.91 190.39L454.27 179.98C454.49 178.23 453.3 176.86 451.55 176.86ZM17.82 262.95L61.7 262.95L50.11 352.08C49.81 354.38 51.39 356.19 53.69 356.19L57.12 356.19C59.42 356.19 61.47 354.38 61.77 352.08L73.35 262.95L115.86 262.95L104.27 352.08C103.97 354.38 105.55 356.19 107.85 356.19L111.28 356.19C113.58 356.19 115.63 354.38 115.93 352.08L127.51 262.95L171.39 262.95L158.37 363.04C155.68 383.77 137.27 400.06 116.54 400.06L37.02 400.06C16.29 400.06 2.12 383.77 4.81 363.04ZM172.74 299.97C175.44 279.24 193.84 262.95 214.58 262.95L242.68 262.95C263.41 262.95 277.58 279.24 274.89 299.97L261.88 400.06L196.75 400.06C176.02 400.06 161.85 383.77 164.54 363.04L165.52 355.5C168.22 334.77 186.63 318.48 207.36 318.48L223.12 318.48C225.43 318.48 227.47 316.67 227.77 314.37L228.22 310.94C228.52 308.64 226.94 306.83 224.64 306.83L171.85 306.83ZM216.22 345.22C213.92 345.22 211.87 347.03 211.57 349.33L209.79 363.04C209.49 365.35 211.07 367.16 213.37 367.16L216.8 367.16C219.1 367.16 221.14 365.35 221.44 363.04L223.23 349.33C223.53 347.03 221.95 345.22 219.65 345.22ZM285.87 262.95L351 262.95C371.73 262.95 385.9 279.24 383.21 299.97L370.19 400.06L324.95 400.06L336.89 308.2C337.19 305.9 335.61 304.09 333.31 304.09L329.88 304.09C327.58 304.09 325.54 305.9 325.24 308.2L313.29 400.06L268.05 400.06ZM412.01 262.95L457.26 262.95L453.51 291.75L474.08 291.75L469.8 324.65L449.24 324.65L444.78 358.93C444.38 362 446.48 364.41 449.55 364.41L464.63 364.41L460 400.06L431.21 400.06C410.48 400.06 396.31 383.77 399 363.04L403.99 324.65L386.17 324.65L390.44 291.75L408.27 291.75Z"/>
+<path id="logo-star" d="M335.43 4.7C336.42 2.37 337.95 2.18 338.9 4.29L356.95 44.15L403.23 42.92C405.67 42.86 406.13 44.23 404.27 46.05L369.07 80.46L378.83 123.94C379.34 126.24 378.1 127.27 376 126.29L336.19 107.69L295.95 135.79C293.83 137.27 292.6 136.53 293.16 134.11L303.76 88.21L269.13 62.09C267.3 60.72 267.79 59.23 270.23 58.71L316.59 48.94Z"/>
+</defs></svg>
+<a class="skip" href="#work">skip to my work</a>
+<div id="stage" aria-hidden="true"><canvas id="view"></canvas></div>
+<header id="title">
+	<div id="art" aria-hidden="true"><div class="slide on"><picture><source media="(max-aspect-ratio: 4/5)" srcset="i/embankment-tall.avif?v=3d71582832"><img class="far" src="i/embankment.avif?v=e26687785c" alt="" width="1920" height="1080" fetchpriority="high"></picture><picture><source media="(max-aspect-ratio: 4/5)" srcset="i/embankment-tall-near.avif?v=5335362dbe"><img class="near" src="i/embankment-near.avif?v=9f1d8e4830" alt="" width="1920" height="1080"></picture></div></div>
+	<div class="who" data-who></div>
+	<button type="button" class="hour" data-kit="theme" aria-label="switch between evening and night"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path class="moon" d="M20 14.3A8.5 8.5 0 0 1 9.7 4a8.5 8.5 0 1 0 10.3 10.3z"/><g class="sun"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.7M12 18.8v2.7M2.5 12h2.7M18.8 12h2.7M5.3 5.3l1.9 1.9M16.8 16.8l1.9 1.9M18.7 5.3l-1.9 1.9M7.2 16.8l-1.9 1.9"/></g></svg></button>
+	<div class="front">
+		<svg class="logo" viewBox="-2 -4 519 409" role="img" aria-label="sh*t people want, the game"><g class="back"><path d="M40 178h430v54H40zM160 312h95v56h-95z"/><use href="#logo-ink"/><use href="#logo-star"/></g><use class="ink" href="#logo-ink"/><g class="spin"><use class="gold" href="#logo-star"/></g></svg>
+		<p class="lede" data-lede lang="en" dir="ltr"></p>
+		<div class="go" data-go></div>
+	</div>
+	<div class="wait" data-wait hidden></div>
+</header>
+<div id="menu">
+	<nav id="tabs" aria-label="sections"></nav>
+	<div id="pane">
+		<main id="main"></main>
+		<footer id="foot"></footer>
+	</div>
+</div>
+<noscript><p class="plain"><a href="/llms.txt">Aeden Thomas: read this page as plain text</a></p></noscript>
+</body>
+</html>

@@ -1,0 +1,1 @@
+export function createBus(){const e=new Map,t=new Map,o={on:(t,n)=>(e.has(t)||e.set(t,new Set),e.get(t).add(n),()=>o.off(t,n)),off(t,o){e.get(t)?.delete(o)},emit(o,n){t.set(o,n??!0);for(const t of e.get(o)||[])try{t(n)}catch(e){console.error(e)}for(const t of e.get("*")||[])t(o,n)},last:e=>t.get(e)};return o}
