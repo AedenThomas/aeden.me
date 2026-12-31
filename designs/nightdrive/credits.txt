@@ -1,0 +1,388 @@
+NIGHT DRIVE
+Work by other people in this game, and what was done to it.
+
+
+The city
+--------
+
+Map data (c) OpenStreetMap contributors, Open Database License 1.0. Streets, footprints, heights and names, turned into the game's own geometry.
+  https://www.openstreetmap.org/copyright
+Heights of the ground: (c) Environment Agency copyright and/or database right 2015, Open Government Licence v3.0, from Mapzen's Terrain Tiles.
+  https://registry.opendata.aws/terrain-tiles/
+Skies, surfaces and some of the goods in the shop windows: Poly Haven, CC0.
+  https://polyhaven.com
+
+Vehicles
+--------
+
+All sixteen were modelled from nothing for this game, by its own scripts. No real maker's design or mark is on any of them, and every name is made up.
+
+Statues
+-------
+
+"Lion Statue" by beachmouse, CC BY 4.0
+  https://sketchfab.com/3d-models/9abb1020ee34465cab478616ece693ac
+  used for trafalgar (the four lions); changed: cut off its slab, reduced it, turned and scaled it, gave it the game's bronze
+"Moulage d'un relief" by Paris 1 Panthéon-Sorbonne, CC BY 4.0
+  https://sketchfab.com/3d-models/13c2431de3004616a807c111a2d91202
+  used for trafalgar (the reliefs on the column's plinth); changed: took two square crops, reduced them, gave them the game's bronze
+"Equestrian statue of Napoleon" by Loïc Norgeot, CC BY 4.0
+  https://sketchfab.com/3d-models/ad3fe0536f4f40c5a2de5b5649b2e639
+  used for trafalgar (the riders); changed: replaced head and hat with a plain head, took off the base, reduced it, gave it the game's bronze
+
+Things in shop windows
+----------------------
+
+"Woman Dress" by Ali Şahan Yalçın, CC BY 4.0
+  https://sketchfab.com/3d-models/7f36459d7f7b43548d56e63d899d7354
+  changed: photographed for a printed picture in the goods sheet: dress in shop windows
+"Men's Two Piece Suit" by DineshThennarasan, CC BY 4.0
+  https://sketchfab.com/3d-models/8cafbab7a73e4fb7966a00659a4e31ef
+  changed: photographed for a printed picture in the goods sheet: suit in shop windows
+"1830s Frock Coat (Unbuttoned)" by Digital Dressmaker, CC BY 4.0
+  https://sketchfab.com/3d-models/bb2d52721c394447904afa41f70ca56c
+  changed: photographed for a printed picture in the goods sheet: coat in shop windows
+"Leather Jacket" by zacharykozak, CC BY 4.0
+  https://sketchfab.com/3d-models/c9e54b0c51a8424e8f05b774d42c7f80
+  changed: photographed for a printed picture in the goods sheet: leather jacket in shop windows
+"Shoes" by Cyril43, CC BY 4.0
+  https://sketchfab.com/3d-models/08158fa3333a4b288bd2746a6ba6f9e5
+  changed: photographed for a printed picture in the goods sheet: shoes in shop windows
+"Shoes" by Phobos, CC BY 4.0
+  https://sketchfab.com/3d-models/8202cb5fdf654563aa6e3d8e188a17d1
+  changed: photographed for a printed picture in the goods sheet: shoes in shop windows
+"ladies handbag_vol.1" by mr.barbados, CC BY 4.0
+  https://sketchfab.com/3d-models/dd108faff010488db0e4eebbaaa2cebe
+  changed: photographed for a printed picture in the goods sheet: handbag in shop windows
+"SHOULDER HANDBAG" by eeelabvisual, CC BY 4.0
+  https://sketchfab.com/3d-models/5c1fbd5bb1fd4c3f952293cd5afaf4fc
+  changed: photographed for a printed picture in the goods sheet: handbag in shop windows
+"Willoughsby Espresso Machine" by Kuba Wójcik, CC BY 4.0
+  https://sketchfab.com/3d-models/221f20f292144abebf748f837931388c
+  changed: photographed for a printed picture in the goods sheet: coffee machine in cafes; the maker's name faces the wall
+Shop signs are set in open typefaces from Google Fonts (SIL Open Font License or Apache 2.0):
+  Abril Fatface, Alegreya Sans SC, Alfa Slab One, Anton, Archivo, Archivo Black, Arvo, Audiowide, Baloo 2, Bangers, Barlow, Barlow Condensed, Bebas Neue, Berkshire Swash, Black Ops One, Bodoni Moda, Bungee, Bungee Inline, Bungee Shade, Caprasimo, Caveat Brush, Chango, Chewy, Cinzel, Cinzel Decorative, Cookie, Cormorant Garamond, Covered By Your Grace, Creepster, DM Serif Display, Damion, Dela Gothic One, Emblema One, Ewert, Fascinate Inline, Federo, Fjalla One, Forum, Fraunces, Fredoka, Fugaz One, Gloria Hallelujah, Gochi Hand, Grand Hotel, Gravitas One, IM Fell Double Pica SC, IM Fell English, IM Fell English SC, JetBrains Mono, Josefin Sans, Kalam, Kaushan Script, Knewave, League Gothic, Leckerli One, Libre Caslon Display, Libre Caslon Text, Lilita One, Limelight, Lobster, Londrina Shadow, Londrina Solid, Marcellus SC, Megrim, Metal Mania, Monoton, Mr Dafoe, Mrs Sheppards, Neonderthaw, Norican, Nosifer, Nothing You Could Do, Oleo Script, Orbitron, Oswald, Overpass, Pacifico, Parisienne, Passion One, Permanent Marker, Pirata One, Playfair Display, Playfair Display SC, Poiret One, Racing Sans One, Rancho, Reenie Beanie, Righteous, Rock Salt, Rozha One, Rubik Spray Paint, Rubik Wet Paint, Rye, Sacramento, Saira Condensed, Saira Stencil One, Sancreek, Schoolbell, Sedgwick Ave Display, Shrikhand, Sigmar One, Space Grotesk, Special Elite, Spicy Rice, Staatliches, Stardos Stencil, Syncopate, Tilt Neon, Titan One, Ultra, UnifrakturCook, VT323, Vast Shadow, Walter Turncoat, Whisper, Yellowtail, Young Serif
+
+Music
+-----
+
+"Acres" by 1000 Handz, CC BY 4.0
+  https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/acres/
+  changed: levelled, limited, trimmed and faded, joined into Friday Deploy
+"Birds Of Feathers" by 1000 Handz, CC BY 4.0
+  https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-dancehouse-instrumentals/birds-of-feathers/
+  changed: levelled, limited, trimmed and faded, joined into Friday Deploy
+"Midnight Circuit" by 1000 Handz, CC BY 4.0
+  https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/midnight-circuit/
+  changed: levelled, limited, trimmed and faded, joined into Dark Mode
+"Rearview" by 1000 Handz, CC BY 4.0
+  https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/rearview/
+  changed: levelled, limited, trimmed and faded, joined into Dark Mode
+"The Chase" by 1000 Handz, CC BY 4.0
+  https://freemusicarchive.org/music/1000-handz/cc-by-free-to-use-synthwave-instrumentals/the-chase-4/
+  changed: levelled, limited, trimmed and faded, joined into Dark Mode
+"Bus Stop" by HoliznaCC0, CC0 1.0
+  https://freemusicarchive.org/music/holiznacc0/city-slacker/bus-stop/
+  changed: levelled, limited, trimmed and faded, joined into Low Battery Radio
+"Hooptie With The Windows Down" by HoliznaCC0, CC0 1.0
+  https://freemusicarchive.org/music/holiznacc0/city-slacker/hooptie-with-the-windows-down/
+  changed: levelled, limited, trimmed and faded, joined into Commit FM
+"Moving Forward" by HoliznaCC0, CC0 1.0
+  https://freemusicarchive.org/music/holiznacc0/city-slacker/moving-forward/
+  changed: levelled, limited, trimmed and faded, joined into Low Battery Radio
+"Sky Scrapers" by HoliznaCC0, CC0 1.0
+  https://freemusicarchive.org/music/holiznacc0/city-slacker/sky-scrapers/
+  changed: levelled, limited, trimmed and faded, joined into Low Battery Radio
+"Funk Trunk" by Ketsa, CC BY 4.0
+  https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/funk-trunk/
+  changed: levelled, limited, trimmed and faded, joined into The Legacy System
+"London West" by Ketsa, CC BY 4.0
+  https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/london-west/
+  changed: levelled, limited, trimmed and faded, joined into Commit FM
+"Soul Syrup" by Ketsa, CC BY 4.0
+  https://freemusicarchive.org/music/Ketsa/cc-by-free-to-use-for-anything/soul-syrup/
+  changed: levelled, limited, trimmed and faded, joined into Commit FM
+"Husky Strut" by Van Loon, CC BY 4.0
+  https://freemusicarchive.org/music/van-loon/jazz-funk-huh-vol-1/husky-strut/
+  changed: levelled, limited, trimmed and faded, joined into The Legacy System
+"Lan Voon" by Van Loon, CC BY 4.0
+  https://freemusicarchive.org/music/van-loon/jazz-funk-huh-vol-1/lan-voon/
+  changed: levelled, limited, trimmed and faded, joined into The Legacy System
+
+Sounds
+------
+
+From Freesound, all CC0 1.0 unless it says otherwise; cut, filtered, levelled and mixed.
+
+"car_door_closed.aif" by Heigh-hoo  https://freesound.org/s/9876/
+"crunchy leaves.wav" by cognito perceptu  https://freesound.org/s/17125/
+"smallcrowd.wav" by moxobna  https://freesound.org/s/32260/
+"car_horn.wav" by KRAFTWERK2K1  https://freesound.org/s/32417/
+"rainoncarroof.wav" by Spandau  https://freesound.org/s/40700/
+"Car Alarm in Parking Structure.wav" by erkanozan  https://freesound.org/s/51747/
+"horn.wav" by guitarguy1985  https://freesound.org/s/54086/
+"Rubber Metal Wood Impact Collision Bang" by qubodup  https://freesound.org/s/54850/
+"evening_birdsong.wav" by 3bagbrew  https://freesound.org/s/57745/
+"Crate Break 2.wav" by kevinkace  https://freesound.org/s/66778/
+"Crate Break 3.wav" by kevinkace  https://freesound.org/s/66779/
+"Crate Break 4.wav" by kevinkace  https://freesound.org/s/66780/
+"Chrysler LHS tire squeal 04 (04-25-2009).wav" by audible-edge  https://freesound.org/s/71739/
+"Nissan Maxima burnout (04-25-2009).wav" by audible-edge  https://freesound.org/s/71740/
+"Hubcap2.wav" by snardin42  https://freesound.org/s/73199/
+"Gull.wav" by nigelcoop  https://freesound.org/s/73497/
+"Seagull trill and whine.wav" by nigelcoop  https://freesound.org/s/75195/
+"Hourlychimebeg.mp3" by hyderpotter  https://freesound.org/s/80289/
+"BigBenstrikes.mp3" by hyderpotter  https://freesound.org/s/80290/
+"Car_Suspension_Creak.aif" by nmscher  https://freesound.org/s/86234/
+"QUARTER.WAV" by hyderpotter  https://freesound.org/s/93143/
+"Walking1_gravel.wav" by tec_studio  https://freesound.org/s/98491/
+"Ferarri 360 Engine revs.aif" by victormalloy  https://freesound.org/s/113187/
+"Lotus Elise start rev idle.aif" by victormalloy  https://freesound.org/s/113205/
+"Porsche fire ignition.aif" by victormalloy  https://freesound.org/s/113215/
+"Paper_Shake.aif" by kbnevel  https://freesound.org/s/119847/
+"Bird Wings.aif" by TOC1  https://freesound.org/s/120107/
+"Industrial Air Horn" by mcpable  https://freesound.org/s/131930/
+"Car Start" by snakebarney  https://freesound.org/s/138099/
+"Gilera Runner 2007 revs backfire cold idle" by lovretta  https://freesound.org/s/140384/
+"Plastic Hit 2.wav" by bellick  https://freesound.org/s/151466/
+"Plastic Hit 3.wav" by bellick  https://freesound.org/s/151468/
+"Dog Double Bark" by Jace  https://freesound.org/s/155309/
+"fountain" by martats  https://freesound.org/s/156969/
+"DSLR Camera Click" by akonze  https://freesound.org/s/157812/
+"Heavy Breathing" by Under7dude  https://freesound.org/s/163383/
+"Fountain_1.wav" by skyko  https://freesound.org/s/169250/
+"AMB_M_City_Rain_Light.wav" by conleec  https://freesound.org/s/171980/
+"Rubber Shoe Squeak.wav" by baidonovan  https://freesound.org/s/187343/
+"Metal pole, dropping, set down, metal ring.wav" by SpliceSound  https://freesound.org/s/188206/
+"River waves thames with people in boats on water and children playing nearby.WAV" by RobertMThomas  https://freesound.org/s/192785/
+"Truck Reverse Beeper.wav" by Disasteradio  https://freesound.org/s/197166/
+"abrupt stopping car on wet ground.aif" by Ermens  https://freesound.org/s/199525/
+"Bottle Shattering.wav" by spookymodem  https://freesound.org/s/202093/
+"footsteps grass.wav" by Yuval  https://freesound.org/s/206030/
+"Thump.wav" by Macif  https://freesound.org/s/207824/
+"Camera Focusing and Shutter" by uEffects  https://freesound.org/s/207865/
+"Stone Steps" by Phil25  https://freesound.org/s/208103/
+"car door close.wav" by monotraum  https://freesound.org/s/208695/
+"Cash Register Purchase" by Zott820  https://freesound.org/s/209578/
+"Metal Hit Cartoon" by Johnnyfarmer  https://freesound.org/s/209771/
+"Opening and closing the train door.flac" by jrosin  https://freesound.org/s/209969/
+"Umbrella Hit in Trash Can" by evanmack01  https://freesound.org/s/216419/
+"ratty squeaks.wav" by Reitanna  https://freesound.org/s/217767/
+"Glass Break" by unfa  https://freesound.org/s/221528/
+"Jacket Rustle_Aggressive 2.wav" by jaredpass24  https://freesound.org/s/235243/
+"Car Crash" by squareal  https://freesound.org/s/237375/
+"Glass Smash.wav" by chewiesmissus  https://freesound.org/s/244238/
+"A12 Traffic constant London.wav" by Cheeseheadburger  https://freesound.org/s/244520/
+"140802_London_OxfordStSide_F.wav" by blaukreuz  https://freesound.org/s/252699/
+"Noisy Garbage truck.WAV" by mmplisskin  https://freesound.org/s/254228/
+"car door opening5" by supersnd  https://freesound.org/s/260078/
+"Bus Pulls Away" by lauramellis  https://freesound.org/s/263111/
+"Crowd Ooohs and Ahhhs in Excitement" by noah0189  https://freesound.org/s/264499/
+"breaking_glass_mirror_Rode_NTG3.wav" by gladkiy  https://freesound.org/s/276938/
+"pigeon.wav" by squashy555  https://freesound.org/s/319512/
+"Metal Hit 2" by dslrguide  https://freesound.org/s/321482/
+"Crowd laugh.wav" by deleted_user_2104797  https://freesound.org/s/324894/
+"Crowd gasp.wav" by deleted_user_2104797  https://freesound.org/s/324895/
+"Body fall 1.wav" by deleted_user_2104797  https://freesound.org/s/325270/
+"WetFootsteps.wav" by sqeeeek  https://freesound.org/s/326543/
+"Fast Collision" by qubodup  https://freesound.org/s/332056/
+"opening_Car_door.wav" by rnl  https://freesound.org/s/335102/
+"concrete_female_heels.wav" by LOVEBURD  https://freesound.org/s/343390/
+"cave 01" by rucisko  https://freesound.org/s/343742/
+"Hard Rain on Car Roof.wav" by eRobb4  https://freesound.org/s/344460/
+"Body fall_04.wav" by deleted_user_2104797  https://freesound.org/s/346692/
+"Body fall_01.wav" by deleted_user_2104797  https://freesound.org/s/346695/
+"London: Night Street Sounds" by ianaces  https://freesound.org/s/347027/
+"Air Impact Wrench" by sevenbsb  https://freesound.org/s/349398/
+"Leather Jacket Wooshes" by jtnewlin13  https://freesound.org/s/349863/
+"HeavyRingingClang.mp3" by wilhellboy  https://freesound.org/s/351370/
+"Wind Whipping By.wav" by FunWithSound  https://freesound.org/s/361487/
+"Human Impact on Ground" by alegemaate  https://freesound.org/s/364690/
+"Sitcom Laughter with Applause, Small Audience" by Kinoton  https://freesound.org/s/371562/
+"Pub in Cambridge" by domasmo  https://freesound.org/s/376456/
+"bell.wav" by 13gkopeckak  https://freesound.org/s/378911/
+"Light rain on street.wav" by BonnyOrbit  https://freesound.org/s/380651/
+"zavírání a otevírání dveří - opening and closing doors.wav" by 13FPanska_Prochazkova_Lucie  https://freesound.org/s/381666/
+"Squeaky Wheels.wav" by Shamewap  https://freesound.org/s/389687/
+"Keys jingling" by Lightnessko  https://freesound.org/s/390324/
+"Plane flying overhead.wav" by gpag1  https://freesound.org/s/392486/
+"Pashley 'Ding Dong' type Bike bell.WAV" by dm103  https://freesound.org/s/400695/
+"short pigeon wing flap" by zouzmusic  https://freesound.org/s/414671/
+"Crash.wav" by CogFireStudios  https://freesound.org/s/420356/
+"Boat Horn.aif" by devy32  https://freesound.org/s/441223/
+"Big Water Splash" by qubodup  https://freesound.org/s/442773/
+"MONEY_001.wav" by rolandseer  https://freesound.org/s/443334/
+"police whistle nearby good detail and echo India.flac" by kyles  https://freesound.org/s/451464/
+"Underground Station in Germany" by florianreichelt  https://freesound.org/s/451721/
+"05 Horn.wav" by 15HPanska_Ruttner_Jan  https://freesound.org/s/461679/
+"Bin_Knocked_Over.wav" by Galbenshire  https://freesound.org/s/464576/
+"The Thames" by Dartcheff  https://freesound.org/s/464999/
+"phone short buzz" by richwise  https://freesound.org/s/476836/
+"Small dog bark" by giddster  https://freesound.org/s/484297/
+"Camera Shutter.m4a" by applesandpears50  https://freesound.org/s/485711/
+"Trash can falling" by Nestra  https://freesound.org/s/498434/
+"Piano Slam" by Rvgerxini  https://freesound.org/s/502551/
+"Hiking Boot Footsteps on Grass" by Fission9  https://freesound.org/s/521587/
+"Hiking Boot Footsteps on Stone" by Fission9  https://freesound.org/s/521590/
+"Light rain from inside car" by richwise  https://freesound.org/s/522902/
+"Forest, close up of trees rustling in the wind.wav" by Anya_Media  https://freesound.org/s/523389/
+"pigeons_fly away_ wing flaps_CsG" by csaszi  https://freesound.org/s/528250/
+"under the highway bridge atmo field recording" by Garuda1982  https://freesound.org/s/529580/
+"Metal Impact" by Rickplayer  https://freesound.org/s/530486/
+"London Eye - Amongst Crowd Below.wav" by watkinsonic  https://freesound.org/s/530881/
+"Fox screaming in the night.mp3" by craigsays  https://freesound.org/s/537586/
+"Argument.wav" by Ambientsoundapp  https://freesound.org/s/537989/
+"Bus Engine Idling" by bikesnbassboi  https://freesound.org/s/540398/
+"Metal Drag Short.mp3" by belanhud  https://freesound.org/s/543625/
+"Car Door open and close 3.wav" by NachtmahrTV  https://freesound.org/s/556690/
+"Electric shutters opening - close up" by khenshom  https://freesound.org/s/557377/
+"Car Horn_Irritated driver stuck in traffic.wav" by wanaki  https://freesound.org/s/569613/
+"Tricycle wheel squeek.wav" by TRP  https://freesound.org/s/577320/
+"Aprilla SR-50 ( scooter sound )" by dif1891  https://freesound.org/s/591372/
+"Car Crash (with Glass)" by magnuswaker  https://freesound.org/s/592388/
+"Traffic Light Beep.wav" by mincedbeats  https://freesound.org/s/593968/
+"Ducks" by D4XX  https://freesound.org/s/607226/
+"single car drives by on a wet country road field recording" by Garuda1982  https://freesound.org/s/613963/
+"Cold start of old diesel car" by Mullumbimby  https://freesound.org/s/622829/
+"train runs over metal bridge" by Garuda1982  https://freesound.org/s/632275/
+"Fox Screams" by Soundburst  https://freesound.org/s/634005/
+"Church bells close and far away" by BonnyOrbit  https://freesound.org/s/645850/
+"Cars and trucks passing by on a wet road" by klau78  https://freesound.org/s/648786/
+"Big Structure Collision Heard from Inside" by Osvoldon  https://freesound.org/s/653294/
+"Nylon Jacket or Raincoat" by IENBA  https://freesound.org/s/658410/
+"robin song" by Andrew.soundscape  https://freesound.org/s/671058/
+"Running footsteps on pavement.WAV" by thomasanthony321  https://freesound.org/s/682771/
+"Pigeon, Flies Away, Flapping Wings" by Kinoton  https://freesound.org/s/689998/
+"Footsteps on Metal" by IENBA  https://freesound.org/s/698697/
+"Walkie Talkie radio static" by SEF7  https://freesound.org/s/701330/
+"Big falling debris (crash)" by xkeril  https://freesound.org/s/703247/
+"Fall debris (crash)" by xkeril  https://freesound.org/s/703248/
+"BF_slide the wall" by maatre  https://freesound.org/s/735421/
+"Large fan in train station" by itinerantmonk108  https://freesound.org/s/742847/
+"Climbing Metal Ladder hands and feet" by DeqstersLab  https://freesound.org/s/767343/
+"Car Antilag (No cleanup, 32float)" by modusmogulus  https://freesound.org/s/797835/
+"duke_dublin_doors" by noisymichael  https://freesound.org/s/826621/
+"bluehdi_rev_hold.wav" by Mihacappy  https://freesound.org/s/827860/
+"Diesel bus pulling away" by pnwheeler  https://freesound.org/s/831721/
+"VSCO 2 Community Edition" by Versilian Studios  https://github.com/sgossner/VSCO-2-CE
+
+Made in code, nothing of anybody's in them: the sirens, moped horn, electric van's motor, ice-cream chime, turbo flutter, menu and wheel sounds, stars, phone ring, message, boost, antigravity, the score, the news pips, the station idents and the whole of Stand-Up. Everybody who speaks is synthetic: Kokoro-82M by hexgrad with misaki (both Apache 2.0, https://huggingface.co/hexgrad/Kokoro-82M), blended until they are nobody's voice.
+
+People
+------
+
+Bodies, faces, skins, shoes, hats and lashes: MakeHuman and its community, CC0 1.0. Hair and bags are our own.
+  https://static.makehumancommunity.org
+
+"Female Overcoat" by 3DGunsmith, CC BY 4.0
+  https://sketchfab.com/3d-models/4bc89e3be7fb4c11b3b1153e9ea384dd
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: coat
+"Woman Dress" by Ali Şahan Yalçın, CC BY 4.0
+  https://sketchfab.com/3d-models/7f36459d7f7b43548d56e63d899d7354
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: party
+"Hooded Jacket" by ArtDevice, CC BY 4.0
+  https://sketchfab.com/3d-models/562280813fa74612a89369d4b791e011
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: hoodie
+"Black jeans" by assetfactory, CC BY 4.0
+  https://sketchfab.com/3d-models/50fd334123164e3eaeb95fffd88f166b
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: cargos
+"Male jeans" by assetfactory, CC BY 4.0
+  https://sketchfab.com/3d-models/42c9ae9b6b724735851cb72417c296c5
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: jeans
+"A Fashionable Waistcoat" by Blamyris "W0rldbuilder" Cardona, CC BY 4.0
+  https://sketchfab.com/3d-models/2a270a2021df444b926fc68aa0ea2136
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: waistcoat
+"Traje de dos piezas para hombre_01, años 50" by carmenpaloma, CC BY 4.0
+  https://sketchfab.com/3d-models/9cbaa626337a42fa8299cdd4a0be8477
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: traje
+"Leather Jacket" by Commissar_Hal, CC BY 4.0
+  https://sketchfab.com/3d-models/af54b2e2d2ba4fbdafc08856d3d0c77b
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: leather
+"Mens Jacket" by DarryleH, CC BY 4.0
+  https://sketchfab.com/3d-models/8b363c50623445c5b76be30f100364d8
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: bomber, gilet
+"Men's Two Piece Suit" by DineshThennarasan, CC BY 4.0
+  https://sketchfab.com/3d-models/8cafbab7a73e4fb7966a00659a4e31ef
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: trousers
+"Suit Jacket" by ExposedLeaf, CC BY 4.0
+  https://sketchfab.com/3d-models/8aa66be29de94480bb28e42330dd6d80
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: blazer
+"Body" by Forest Run Forever, CC BY 4.0
+  https://sketchfab.com/3d-models/76fbc92213bf4160bc6b0a3e5be2c621
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: rolled
+"T-shirt - Lengan Pendek" by Ikal.Ichwan, CC BY 4.0
+  https://sketchfab.com/3d-models/0f7c1ad13f114f2b9da596641bb47fa7
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: tee_m
+"Dickies Long Sleeve Shirt" by Kodie Russell, CC BY 4.0
+  https://sketchfab.com/3d-models/f6f27327fbaf423081ae9da8e5dc109e
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: longsleeve
+"T+shirts" by NeoQueer, CC BY 4.0
+  https://sketchfab.com/3d-models/766be84457bd4b50a04c1d7442444baf
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: tee_w
+"Shoulderless shirt" by neutralize, CC BY 4.0
+  https://sketchfab.com/3d-models/80bcd0dc25c04c8a94383e0dfc49fdcc
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: bardot
+"Pants 1" by neutralize, CC BY 4.0
+  https://sketchfab.com/3d-models/8784b8cf48aa490797cd13c33ccd60e8
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: chinos, shorts
+"Floral Dress" by Osmium, CC BY 4.0
+  https://sketchfab.com/3d-models/1dba9638e83145578b6ae73241100c5c
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: tiers
+"puff sleeve and jumper (skirt)" by Takeru, CC BY 4.0
+  https://sketchfab.com/3d-models/1f94546fb3c04051957958098fe1ee06
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: pinafore
+"Jacket with separate hood" by VALIDOL, CC BY 4.0
+  https://sketchfab.com/3d-models/a0ba031ea957441397ea3e54adc41528
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: anorak
+"Skirt and t-shirt" by Virtual Pandora, CC BY 4.0
+  https://sketchfab.com/3d-models/e0ea80504d914211a96a8c36a4e1a4db
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: spot
+"Stretchy Jeans" by wolfgar74, CC BY 4.0
+  https://sketchfab.com/3d-models/a46804faa54a4513a470592ec9d8e24e
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: skinny
+"dress" by ZahraAmini, CC BY 4.0
+  https://sketchfab.com/3d-models/9eb452d88fe04784a7af448d217b53dd
+  changed: taken off its figure, thinned, fitted to our bodies, its shading and folds kept as grey pictures, colours our own: sheath
+
+How people walk, run, start, stop, turn, climb stairs and get up again: recordings of real people, fitted to our skeleton, cut and joined.
+Open Motion Project by ACCAD, The Ohio State University, CC BY 3.0 (the player's walking and running)
+  https://accad.osu.edu/research/motion-lab/mocap-system-and-data
+100STYLE by Ian Mason, Sebastian Starke and Taku Komura, CC BY 4.0 (how different people in the street walk)
+  https://www.ianxmason.com/100style/
+The Carnegie Mellon University motion capture database, created with funding from NSF EIA-0196217 (sprints, stairs, getting up, more walks)
+  http://mocap.cs.cmu.edu
+The skeleton, how people stand, and some of the moves: Microsoft Rocketbox.
+  https://github.com/microsoft/Microsoft-Rocketbox
+Other moves: Universal Animation Library 1 and 2 by Quaternius, CC0.
+  https://quaternius.com
+
+MIT License
+
+Copyright (c) 2020 Microsoft
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Licences
+--------
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+CC BY 3.0: https://creativecommons.org/licenses/by/3.0/
+CC0 1.0: https://creativecommons.org/publicdomain/zero/1.0/
+ODbL 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Open Government Licence v3.0: https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/
