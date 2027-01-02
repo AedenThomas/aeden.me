@@ -1,0 +1,560 @@
+{
+ "layers": [
+  "plain",
+  "stone",
+  "carved",
+  "granite",
+  "redbrick",
+  "stockbrick",
+  "concrete",
+  "paving",
+  "slate",
+  "bark",
+  "grass",
+  "asphalt"
+ ],
+ "sources": {
+  "stone": [
+   "plaster_brick_pattern",
+   2.4
+  ],
+  "carved": [
+   "grey_plaster_02",
+   2.0
+  ],
+  "granite": [
+   "medieval_blocks_03",
+   3.0
+  ],
+  "redbrick": [
+   "red_brick",
+   1.6
+  ],
+  "stockbrick": [
+   "brick_wall_003",
+   1.2
+  ],
+  "concrete": [
+   "concrete_wall_007",
+   3.0
+  ],
+  "paving": [
+   "concrete_pavement_02",
+   2.4
+  ],
+  "slate": [
+   "grey_roof_01",
+   2.4
+  ],
+  "bark": [
+   "bark_platanus",
+   1.2
+  ],
+  "grass": [
+   "leafy_grass",
+   2.4
+  ],
+  "asphalt": [
+   "asphalt_pit_lane",
+   2.4
+  ]
+ },
+ "materials": {
+  "stone": {
+   "id": 0,
+   "layer": "stone",
+   "rough": 0.85,
+   "metal": 0,
+   "about": "smooth Portland stone in big courses. Pale grey-white. Tint it: honey (1,.86,.62) for older limestone",
+   "base": [
+    0.6,
+    0.575,
+    0.52
+   ]
+  },
+  "carved": {
+   "id": 1,
+   "layer": "carved",
+   "rough": 0.85,
+   "metal": 0,
+   "about": "weathered stone with no joints, for mouldings, tracery, statues, capitals",
+   "base": [
+    0.56,
+    0.53,
+    0.46
+   ]
+  },
+  "granite": {
+   "id": 2,
+   "layer": "granite",
+   "rough": 0.75,
+   "metal": 0,
+   "about": "rough grey granite blocks: river walls, plinths, piers",
+   "base": [
+    0.3,
+    0.29,
+    0.275
+   ]
+  },
+  "redbrick": {
+   "id": 3,
+   "layer": "redbrick",
+   "rough": 0.9,
+   "metal": 0,
+   "about": "Victorian red brick",
+   "base": [
+    0.36,
+    0.135,
+    0.085
+   ]
+  },
+  "stockbrick": {
+   "id": 4,
+   "layer": "stockbrick",
+   "rough": 0.9,
+   "metal": 0,
+   "about": "yellow-brown London stock brick",
+   "base": [
+    0.42,
+    0.32,
+    0.21
+   ]
+  },
+  "concrete": {
+   "id": 5,
+   "layer": "concrete",
+   "rough": 0.8,
+   "metal": 0,
+   "about": "board-marked concrete",
+   "base": [
+    0.4,
+    0.385,
+    0.355
+   ]
+  },
+  "paving": {
+   "id": 6,
+   "layer": "paving",
+   "rough": 0.7,
+   "metal": 0,
+   "about": "pavement slabs",
+   "base": [
+    0.27,
+    0.255,
+    0.235
+   ]
+  },
+  "slate": {
+   "id": 7,
+   "layer": "slate",
+   "rough": 0.6,
+   "metal": 0,
+   "about": "slate roof tiles",
+   "base": [
+    0.085,
+    0.09,
+    0.1
+   ]
+  },
+  "bark": {
+   "id": 8,
+   "layer": "bark",
+   "rough": 0.95,
+   "metal": 0,
+   "about": "London plane bark",
+   "base": [
+    0.2,
+    0.165,
+    0.125
+   ]
+  },
+  "grass": {
+   "id": 9,
+   "layer": "grass",
+   "rough": 1.0,
+   "metal": 0,
+   "about": "lawn",
+   "base": [
+    0.07,
+    0.105,
+    0.03
+   ]
+  },
+  "tarmac": {
+   "id": 36,
+   "layer": "asphalt",
+   "rough": 0.86,
+   "metal": 0,
+   "about": "side streets (the road you drive on has its own shader)",
+   "base": [
+    0.06,
+    0.059,
+    0.06
+   ]
+  },
+  "paint": {
+   "id": 10,
+   "layer": "plain",
+   "rough": 0.35,
+   "metal": 0,
+   "about": "gloss paint on iron or steel. Tint it: black, Westminster green, pillar-box red",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "matte": {
+   "id": 11,
+   "layer": "plain",
+   "rough": 0.8,
+   "metal": 0,
+   "about": "anything flat and dull: rubber, plastic, canvas, lead roofs",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "steel": {
+   "id": 12,
+   "layer": "plain",
+   "rough": 0.35,
+   "metal": 1,
+   "about": "bare or galvanised metal",
+   "base": [
+    0.62,
+    0.63,
+    0.65
+   ]
+  },
+  "gold": {
+   "id": 13,
+   "layer": "plain",
+   "rough": 0.28,
+   "metal": 1,
+   "about": "gilding. Tint (1,.68,.25)",
+   "base": [
+    1.0,
+    0.7,
+    0.28
+   ]
+  },
+  "glass": {
+   "id": 14,
+   "layer": "plain",
+   "rough": 0.05,
+   "metal": 0,
+   "flag": "glass",
+   "about": "opaque dark reflective glazing. Tint it near-black. Never lit",
+   "base": [
+    0.02,
+    0.024,
+    0.028
+   ]
+  },
+  "window": {
+   "id": 15,
+   "layer": "plain",
+   "rough": 0.08,
+   "metal": 0,
+   "flag": "window",
+   "about": "glazing that may be lit at night: the tint is the colour of its light. One quad per pane, so each lights at random",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "glow": {
+   "id": 16,
+   "layer": "plain",
+   "rough": 0.5,
+   "metal": 0,
+   "flag": "glow",
+   "about": "a light source: lamp globes, clock faces, LED strips. The tint is its colour, strength is set by glow=",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "clear": {
+   "id": 17,
+   "layer": "plain",
+   "rough": 0.03,
+   "metal": 0,
+   "flag": "clear",
+   "about": "see-through glass, drawn in its own transparent pass. Use it sparingly",
+   "base": [
+    0.9,
+    0.95,
+    1.0
+   ]
+  },
+  "carpaint": {
+   "id": 20,
+   "rough": 0.38,
+   "metal": 0.7,
+   "flag": "carpaint",
+   "about": "the hero car's bodywork. Its colour is set live in the game, so leave the tint at (1,1,1)",
+   "base": [
+    0.05,
+    0.055,
+    0.065
+   ],
+   "layer": "plain"
+  },
+  "carbon": {
+   "id": 21,
+   "rough": 0.35,
+   "metal": 0,
+   "flag": "carbon",
+   "about": "gloss carbon fibre: splitter, skirts, diffuser, wing",
+   "base": [
+    0.018,
+    0.018,
+    0.02
+   ],
+   "layer": "plain"
+  },
+  "rubber": {
+   "id": 22,
+   "rough": 0.85,
+   "metal": 0,
+   "about": "tyres",
+   "base": [
+    0.018,
+    0.018,
+    0.019
+   ],
+   "layer": "plain"
+  },
+  "rim": {
+   "id": 23,
+   "rough": 0.25,
+   "metal": 1,
+   "about": "wheel spokes and barrels. Tint it",
+   "base": [
+    0.3,
+    0.31,
+    0.33
+   ],
+   "layer": "plain"
+  },
+  "disc": {
+   "id": 24,
+   "rough": 0.3,
+   "metal": 1,
+   "about": "brake discs",
+   "base": [
+    0.45,
+    0.44,
+    0.43
+   ],
+   "layer": "plain"
+  },
+  "caliper": {
+   "id": 25,
+   "rough": 0.3,
+   "metal": 0,
+   "about": "brake calipers. Tint it",
+   "base": [
+    1,
+    1,
+    1
+   ],
+   "layer": "plain"
+  },
+  "cabin": {
+   "id": 26,
+   "rough": 0.75,
+   "metal": 0,
+   "about": "everything inside the car. Tint it",
+   "base": [
+    1,
+    1,
+    1
+   ],
+   "layer": "plain"
+  },
+  "carglass": {
+   "id": 27,
+   "rough": 0.03,
+   "metal": 0,
+   "flag": "clear",
+   "about": "the car's windows, its own see-through pass",
+   "base": [
+    0.05,
+    0.06,
+    0.065
+   ],
+   "layer": "plain"
+  },
+  "headlight": {
+   "id": 28,
+   "rough": 0.3,
+   "metal": 0,
+   "flag": "glow",
+   "about": "LEDs of the headlights and running lights",
+   "base": [
+    0.85,
+    0.93,
+    1
+   ],
+   "layer": "plain"
+  },
+  "taillight": {
+   "id": 29,
+   "rough": 0.3,
+   "metal": 0,
+   "flag": "glow",
+   "about": "tail light LEDs, always on, brighter under braking",
+   "base": [
+    1,
+    0.03,
+    0.015
+   ],
+   "layer": "plain"
+  },
+  "brakelight": {
+   "id": 30,
+   "rough": 0.3,
+   "metal": 0,
+   "flag": "glow",
+   "about": "LEDs lit only under braking",
+   "base": [
+    1,
+    0.03,
+    0.015
+   ],
+   "layer": "plain"
+  },
+  "indicator": {
+   "id": 31,
+   "rough": 0.3,
+   "metal": 0,
+   "flag": "glow",
+   "about": "turn signals",
+   "base": [
+    1,
+    0.36,
+    0.02
+   ],
+   "layer": "plain"
+  },
+  "reverse": {
+   "id": 32,
+   "rough": 0.3,
+   "metal": 0,
+   "flag": "glow",
+   "about": "reversing lamps",
+   "base": [
+    1,
+    1,
+    1
+   ],
+   "layer": "plain"
+  },
+  "plate": {
+   "id": 33,
+   "rough": 0.4,
+   "metal": 0,
+   "flag": "plate",
+   "about": "a number plate, one quad with UVs 0..1 (set them yourself). The game draws its text",
+   "base": [
+    1,
+    1,
+    1
+   ],
+   "layer": "plain"
+  },
+  "screen": {
+   "id": 34,
+   "rough": 0.3,
+   "metal": 0,
+   "flag": "screen",
+   "about": "a video screen or billboard, UVs 0..1 (set them yourself). The game draws its picture",
+   "base": [
+    1,
+    1,
+    1
+   ],
+   "layer": "plain"
+  },
+  "leaf": {
+   "id": 35,
+   "rough": 0.7,
+   "metal": 0,
+   "flag": "cutout",
+   "about": "foliage cards, UVs into the leaf atlas",
+   "base": [
+    1,
+    1,
+    1
+   ],
+   "layer": "plain"
+  },
+  "decal": {
+   "id": 37,
+   "layer": "plain",
+   "rough": 0.7,
+   "metal": 0,
+   "flag": "decal",
+   "about": "a printed or painted picture from a sheet: posters, stickers, liveries, road words. UV: page number + u across, v up, inside that page. Alpha cuts it out. Lit like anything else",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "neon": {
+   "id": 38,
+   "layer": "plain",
+   "rough": 0.5,
+   "metal": 0,
+   "flag": "neon",
+   "about": "the same as decal, but it lights up after dark: lightboxes, tube signs, screens, neon. glow= sets how brightly (1 a lightbox, 4 a neon tube)",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "sign": {
+   "id": 39,
+   "layer": "plain",
+   "rough": 0.55,
+   "metal": 0,
+   "flag": "sign",
+   "about": "a shop's name board, 8 wide to 1 high. UV 0..1 across the whole board; which of the 64 names it shows is the instance's variant. glow= as for neon, 0 for a painted board",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  },
+  "tinted": {
+   "id": 40,
+   "layer": "plain",
+   "rough": 0.45,
+   "metal": 0,
+   "flag": "tinted",
+   "about": "paint in the colour that goes with the instance's sign variant: shop fronts, awnings, stall covers. The tint multiplies it",
+   "base": [
+    1,
+    1,
+    1
+   ]
+  }
+ },
+ "_": "albedo = base x tint x (texture / its own mean). Tints are linear RGB multipliers, (1,1,1) by default; for paint, matte and glow the tint is the colour itself.",
+ "pages": [
+  "signs-a",
+  "signs-b",
+  "street",
+  "goods",
+  "road",
+  "vehicles"
+ ]
+}

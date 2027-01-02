@@ -1,0 +1,706 @@
+[
+ {
+  "name": "The Segfault Arms",
+  "kind": "pub",
+  "trade": "pub",
+  "tint": [
+   0.1246,
+   0.0121,
+   0.0121
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Cache Converters",
+  "kind": "services",
+  "trade": "pawnbroker",
+  "tint": [
+   0.0148,
+   0.034,
+   0.1302
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Ctrl+Alt+Deli",
+  "kind": "grocer",
+  "trade": "delicatessen",
+  "tint": [
+   0.0554,
+   0.1111,
+   0.0754
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Null & Void",
+  "kind": "services",
+  "trade": "solicitors",
+  "tint": [
+   0.0121,
+   0.0271,
+   0.0199
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Git & Branch",
+  "kind": "grocer",
+  "trade": "florist",
+  "tint": [
+   0.1359,
+   0.2069,
+   0.1447
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Bubble Sort Tea",
+  "kind": "cafe",
+  "trade": "bubble tea",
+  "tint": [
+   0.7242,
+   0.4392,
+   0.5094
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Byte Size Burgers",
+  "kind": "takeaway",
+  "trade": "burgers",
+  "tint": [
+   0.4136,
+   0.0138,
+   0.0178
+  ],
+  "glow": 3
+ },
+ {
+  "name": "The Duke of Regex",
+  "kind": "pub",
+  "trade": "pub",
+  "tint": [
+   0.0129,
+   0.0535,
+   0.0298
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Reboots",
+  "kind": "chemist",
+  "trade": "chemist",
+  "tint": [
+   0.0112,
+   0.1246,
+   0.0754
+  ],
+  "glow": 1
+ },
+ {
+  "name": "404",
+  "kind": "restaurant",
+  "trade": "restaurant",
+  "tint": [
+   0.0081,
+   0.0096,
+   0.0148
+  ],
+  "glow": 4
+ },
+ {
+  "name": "Java Jane's",
+  "kind": "cafe",
+  "trade": "coffee",
+  "tint": [
+   0.034,
+   0.0842,
+   0.1111
+  ],
+  "glow": 0
+ },
+ {
+  "name": "The Daily Standup",
+  "kind": "theatre",
+  "trade": "comedy club",
+  "tint": [
+   0.1728,
+   0.0062,
+   0.0157
+  ],
+  "glow": 3
+ },
+ {
+  "name": "Off By One",
+  "kind": "boutique",
+  "trade": "watchmaker",
+  "tint": [
+   0.0157,
+   0.0222,
+   0.0325
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Hotfix",
+  "kind": "cafe",
+  "trade": "coffee",
+  "tint": [
+   0.0199,
+   0.0167,
+   0.0148
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Rubber Duck Books",
+  "kind": "bookshop",
+  "trade": "books",
+  "tint": [
+   0.0222,
+   0.063,
+   0.1246
+  ],
+  "glow": 0
+ },
+ {
+  "name": "The Stack & Heap",
+  "kind": "pub",
+  "trade": "pub",
+  "tint": [
+   0.0121,
+   0.0298,
+   0.0888
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Kernel Fried Chicken",
+  "kind": "takeaway",
+  "trade": "fried chicken",
+  "tint": [
+   0.0074,
+   0.0775,
+   0.2929
+  ],
+  "glow": 1.2
+ },
+ {
+  "name": "Pret \u00e0 Compile",
+  "kind": "cafe",
+  "trade": "sandwiches",
+  "tint": [
+   0.0369,
+   0.067,
+   0.0842
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Agile Aerobics",
+  "kind": "services",
+  "trade": "fitness studio",
+  "tint": [
+   0.6213,
+   0.0369,
+   0.1827
+  ],
+  "glow": 1.4
+ },
+ {
+  "name": "Patch Notes",
+  "kind": "boutique",
+  "trade": "tailor",
+  "tint": [
+   0.0517,
+   0.04,
+   0.063
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Tabs & Spaces",
+  "kind": "bookshop",
+  "trade": "stationer",
+  "tint": [
+   0.2365,
+   0.034,
+   0.0246
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Race Condition",
+  "kind": "services",
+  "trade": "bookmaker",
+  "tint": [
+   0.005,
+   0.0535,
+   0.1507
+  ],
+  "glow": 1.2
+ },
+ {
+  "name": "Semi Colon",
+  "kind": "grocer",
+  "trade": "health food",
+  "tint": [
+   0.1827,
+   0.248,
+   0.0554
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Big O Pizza",
+  "kind": "takeaway",
+  "trade": "pizza",
+  "tint": [
+   0.0148,
+   0.1761,
+   0.0517
+  ],
+  "glow": 1.3
+ },
+ {
+  "name": "Lorem Ipsum",
+  "kind": "services",
+  "trade": "language school",
+  "tint": [
+   0.0234,
+   0.061,
+   0.2215
+  ],
+  "glow": 1
+ },
+ {
+  "name": "The Rusty Crab",
+  "kind": "pub",
+  "trade": "pub",
+  "tint": [
+   0.0188,
+   0.0259,
+   0.0284
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Dark Mode",
+  "kind": "services",
+  "trade": "tanning salon",
+  "tint": [
+   0.0271,
+   0.0112,
+   0.0754
+  ],
+  "glow": 3.4
+ },
+ {
+  "name": "Load Balancer",
+  "kind": "services",
+  "trade": "gym",
+  "tint": [
+   0.0222,
+   0.0246,
+   0.0298
+  ],
+  "glow": 1.2
+ },
+ {
+  "name": "The Merge Conflict",
+  "kind": "pub",
+  "trade": "pub",
+  "tint": [
+   0.0865,
+   0.0271,
+   0.0112
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Cookie Consent",
+  "kind": "cafe",
+  "trade": "bakery",
+  "tint": [
+   0.2403,
+   0.3888,
+   0.4086
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Merge & Sons",
+  "kind": "boutique",
+  "trade": "outfitters",
+  "tint": [
+   0.0104,
+   0.0416,
+   0.0246
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Lambda Shish",
+  "kind": "takeaway",
+  "trade": "kebab",
+  "tint": [
+   0.2929,
+   0.0148,
+   0.0104
+  ],
+  "glow": 3
+ },
+ {
+  "name": "Stack Overcoat",
+  "kind": "boutique",
+  "trade": "coats",
+  "tint": [
+   0.5207,
+   0.4764,
+   0.4036
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Sudo Sushi",
+  "kind": "restaurant",
+  "trade": "sushi",
+  "tint": [
+   0.0081,
+   0.0089,
+   0.0104
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Deadlock",
+  "kind": "services",
+  "trade": "locksmith",
+  "tint": [
+   0.0284,
+   0.034,
+   0.04
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Hash Browns",
+  "kind": "cafe",
+  "trade": "cafe",
+  "tint": [
+   0.2929,
+   0.0284,
+   0.0178
+  ],
+  "glow": 1
+ },
+ {
+  "name": "The Runtime",
+  "kind": "theatre",
+  "trade": "theatre",
+  "tint": [
+   0.1302,
+   0.0062,
+   0.0157
+  ],
+  "glow": 2.4
+ },
+ {
+  "name": "Overbyte",
+  "kind": "chemist",
+  "trade": "dentist",
+  "tint": [
+   0.1388,
+   0.3145,
+   0.346
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Fork & Pull",
+  "kind": "restaurant",
+  "trade": "british kitchen",
+  "tint": [
+   0.0416,
+   0.063,
+   0.0517
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Corner Case",
+  "kind": "grocer",
+  "trade": "corner shop",
+  "tint": [
+   0.0138,
+   0.1359,
+   0.061
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Graceful Shutdown",
+  "kind": "services",
+  "trade": "funeral directors",
+  "tint": [
+   0.0222,
+   0.0178,
+   0.0284
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Hello, World",
+  "kind": "services",
+  "trade": "travel agent",
+  "tint": [
+   0.0062,
+   0.1417,
+   0.2442
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Foo Bar",
+  "kind": "pub",
+  "trade": "bar",
+  "tint": [
+   0.0246,
+   0.0104,
+   0.0354
+  ],
+  "glow": 4
+ },
+ {
+  "name": "First National Buffer",
+  "kind": "bank",
+  "trade": "bank",
+  "tint": [
+   0.0188,
+   0.0271,
+   0.0354
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Infinite Loop",
+  "kind": "boutique",
+  "trade": "haberdasher",
+  "tint": [
+   0.2929,
+   0.1246,
+   0.1999
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Pho Loop",
+  "kind": "restaurant",
+  "trade": "vietnamese",
+  "tint": [
+   0.0298,
+   0.1388,
+   0.1191
+  ],
+  "glow": 1
+ },
+ {
+  "name": "The Main Thread",
+  "kind": "boutique",
+  "trade": "clothes",
+  "tint": [
+   0.7924,
+   0.7511,
+   0.6782
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Technical Debt",
+  "kind": "services",
+  "trade": "loans",
+  "tint": [
+   0.1246,
+   0.0271,
+   0.2289
+  ],
+  "glow": 1.2
+ },
+ {
+  "name": "Curried Functions",
+  "kind": "restaurant",
+  "trade": "tandoori",
+  "tint": [
+   0.1761,
+   0.0148,
+   0.0517
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Legacy Records",
+  "kind": "bookshop",
+  "trade": "records",
+  "tint": [
+   0.04,
+   0.0222,
+   0.0148
+  ],
+  "glow": 1.4
+ },
+ {
+  "name": "Private Keys",
+  "kind": "services",
+  "trade": "estate agent",
+  "tint": [
+   0.0035,
+   0.0842,
+   0.0732
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Root Access",
+  "kind": "grocer",
+  "trade": "houseplants",
+  "tint": [
+   0.061,
+   0.1274,
+   0.0517
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Fish & Microchips",
+  "kind": "takeaway",
+  "trade": "fish and chips",
+  "tint": [
+   0.0121,
+   0.1302,
+   0.2761
+  ],
+  "glow": 1.2
+ },
+ {
+  "name": "Blue Screen",
+  "kind": "theatre",
+  "trade": "cinema",
+  "tint": [
+   0.0074,
+   0.0354,
+   0.1359
+  ],
+  "glow": 3
+ },
+ {
+  "name": "The Daemon Barber",
+  "kind": "services",
+  "trade": "barber",
+  "tint": [
+   0.1761,
+   0.0104,
+   0.0129
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Syntax & Sugar",
+  "kind": "grocer",
+  "trade": "sweet shop",
+  "tint": [
+   0.7242,
+   0.2929,
+   0.3937
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Hotel Localhost",
+  "kind": "hotel",
+  "trade": "hotel",
+  "tint": [
+   0.0199,
+   0.0384,
+   0.0517
+  ],
+  "glow": 3
+ },
+ {
+  "name": "C Shells",
+  "kind": "restaurant",
+  "trade": "oysters",
+  "tint": [
+   0.0234,
+   0.0984,
+   0.1388
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Garbage Collection",
+  "kind": "boutique",
+  "trade": "vintage clothes",
+  "tint": [
+   0.3937,
+   0.2929,
+   0.0298
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Spare Cycles",
+  "kind": "services",
+  "trade": "bike shop",
+  "tint": [
+   0.034,
+   0.1895,
+   0.3014
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Pixel Perfect",
+  "kind": "chemist",
+  "trade": "optician",
+  "tint": [
+   0.0211,
+   0.0369,
+   0.0842
+  ],
+  "glow": 1
+ },
+ {
+  "name": "Idle Process",
+  "kind": "cafe",
+  "trade": "coffee and cake",
+  "tint": [
+   0.4289,
+   0.5038,
+   0.3647
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Grep & Breakfast",
+  "kind": "hotel",
+  "trade": "guest house",
+  "tint": [
+   0.1009,
+   0.1447,
+   0.2929
+  ],
+  "glow": 0
+ },
+ {
+  "name": "Spin Lock",
+  "kind": "services",
+  "trade": "launderette",
+  "tint": [
+   0.0517,
+   0.3937,
+   0.434
+  ],
+  "glow": 1
+ }
+]

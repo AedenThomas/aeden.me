@@ -1,0 +1,1 @@
+import{clamp as t}from"../engine/math.js?v=0e711e47ad";export function round(n,o,e,r,s,a){const p=Math.hypot(n,o),c=p<=e?0:t((p-e)/(r-e))**s/p;return a.x=n*c,a.y=o*c,p}export const pull=(n,o,e,r=1)=>{const s=Math.abs(n);return s<=o?0:Math.sign(n)*t((s-o)/(r-o))**e};export const edge=(t,n,o)=>n>.95?Math.min(1,t+2.4*o):0;export const EDGE=.75;
